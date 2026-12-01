@@ -8,6 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on + healthcheck | 1 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
