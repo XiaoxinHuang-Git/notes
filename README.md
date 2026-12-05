@@ -8,7 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
-| [2026-12](notes/2026-12.md) | Docker Compose depends_on + healthcheck、MySQL max_allowed_packet、Nginx 413 上传限制 | 3 条 |
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传、Go typed nil 误判 | 4 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
@@ -37,6 +37,7 @@
 ### Go
 - defer 和 named return → [11-09](notes/2026-11.md#11-09-go-中-defer-和-named-return-一起用时会修改返回值)
 - context 超时与取消 → [11-10](notes/2026-11.md#11-10-go-的-context-在超时和取消时的正确用法)
+- 返回 typed nil 让 err 判空失效 → [12-05](notes/2026-12.md#12-05-go-返回-typed-nil-会让-err-非空判断失效)
 
 ### 缓存
 - 击穿 vs 穿透 vs 雪崩 → [11-11](notes/2026-11.md#11-11-缓存击穿-vs-缓存穿透-vs-缓存雪崩-三个概念和解决方案完全不同)
