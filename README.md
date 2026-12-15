@@ -8,7 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
-| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传、Go typed nil 误判 | 4 条 |
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传、Go typed nil 误判、Linux ulimit -n 文件句柄 | 5 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
@@ -47,6 +47,9 @@
 
 ### API
 - 限流的四种实现方式 → [11-13](notes/2026-11.md#11-13-api-限流的四种实现方式)
+
+### Linux / 系统
+- ulimit -n 文件句柄限制 → [12-15](notes/2026-12.md#12-15-linux-ulimit--n-太小导致服务报-too-many-open-files)
 
 ### DevOps
 - Docker 多阶段构建瘦身 → [11-10](notes/2026-11.md#11-10-docker-多阶段构建瘦身镜像)
