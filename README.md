@@ -8,7 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
-| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传、Go typed nil 误判、Linux ulimit -n 文件句柄 | 5 条 |
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄 | 6 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
@@ -19,6 +19,7 @@
 - HTTPS 配置与强制跳转 → [11-10](notes/2026-11.md#11-10-nginx-https-配置和-http-强制跳转的标准写法)
 - alias 和 root 的区别 → [11-10](notes/2026-11.md#11-10-nginx-的-alias-和-root-路径拼接规则完全不同)
 - 上传 413 与 client_max_body_size → [12-04](notes/2026-12.md#12-04-nginx-上传大文件报-413改-client_max_body_size-只是第一步)
+- proxy_read_timeout 慢接口 504 → [12-16](notes/2026-12.md#12-16-nginx-proxy_read_timeout-默认-60s-导致慢接口被断返回-504)
 
 ### MySQL
 - 字符串列与数字比较索引用不上 → [11-08](notes/2026-11.md#11-08-字符串列与数字比较会让索引失效还会多匹配出数据)
