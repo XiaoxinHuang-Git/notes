@@ -8,7 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
-| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄 | 6 条 |
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key | 7 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
@@ -30,6 +30,7 @@
 ### Redis
 - 分布式锁的三个正确姿势 → [11-09](notes/2026-11.md#11-09-redis-分布式锁的三个正确姿势)
 - PHP Session 存 Redis → [11-10](notes/2026-11.md#11-10-php-用-redis-存-session-的配置和坑)
+- DEL 大 key 阻塞主线程，UNLINK 异步删 → [12-17](notes/2026-12.md#12-17-redis-del-删除大-key-会阻塞主线程改用-unlink-异步删)
 
 ### PHP
 - PDO 关闭模拟预处理的差异 → [11-07](notes/2026-11.md#11-07-pdo-关闭模拟预处理后三个行为会变)
