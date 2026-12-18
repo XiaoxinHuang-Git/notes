@@ -8,7 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
-| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key | 7 条 |
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key、systemd Restart 自动拉起 | 8 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
@@ -52,6 +52,7 @@
 
 ### Linux / 系统
 - ulimit -n 文件句柄限制 → [12-15](notes/2026-12.md#12-15-linux-ulimit--n-太小导致服务报-too-many-open-files)
+- systemd 服务崩溃自动重启 → [12-18](notes/2026-12.md#12-18-systemd-服务崩溃后不会自动重启要配-restart-与启动限速)
 
 ### DevOps
 - Docker 多阶段构建瘦身 → [11-10](notes/2026-11.md#11-10-docker-多阶段构建瘦身镜像)
