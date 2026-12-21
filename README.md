@@ -8,7 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
-| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key、systemd Restart 自动拉起、Docker 容器时区与 tzdata、MySQL 无索引 UPDATE 锁全表 | 10 条 |
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key、systemd Restart 自动拉起、Docker 容器时区与 tzdata、MySQL 无索引 UPDATE 锁全表、MySQL utf8 存 emoji 改 utf8mb4 | 11 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
@@ -27,6 +27,7 @@
 - 连接池三个关键参数 → [11-14](notes/2026-11.md#11-14-mysql-连接池的三个关键参数)
 - max_allowed_packet 大 SQL 直接断连接 → [12-03](notes/2026-12.md#12-03-mysql-max_allowed_packet-导致大-sql-直接报错)
 - WHERE 列没索引的 UPDATE 会锁住全表扫过的行 → [12-20](notes/2026-12.md#12-20-mysql-update-的-where-列没索引锁的是全表扫过的每一行)
+- utf8 存不了 emoji 报 1366，改用 utf8mb4 → [12-21](notes/2026-12.md#12-21-mysql-用-utf8-存-emoji-报-1366改用-utf8mb4)
 
 ### Redis
 - 分布式锁的三个正确姿势 → [11-09](notes/2026-11.md#11-09-redis-分布式锁的三个正确姿势)
