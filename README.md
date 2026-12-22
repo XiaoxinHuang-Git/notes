@@ -8,7 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
-| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key、systemd Restart 自动拉起、Docker 容器时区与 tzdata、MySQL 无索引 UPDATE 锁全表、MySQL utf8 存 emoji 改 utf8mb4 | 11 条 |
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key、systemd Restart 自动拉起、Docker 容器时区与 tzdata、MySQL 无索引 UPDATE 锁全表、MySQL utf8 存 emoji 改 utf8mb4、Go http.Client 不设超时 | 12 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
@@ -42,6 +42,7 @@
 - defer 和 named return → [11-09](notes/2026-11.md#11-09-go-中-defer-和-named-return-一起用时会修改返回值)
 - context 超时与取消 → [11-10](notes/2026-11.md#11-10-go-的-context-在超时和取消时的正确用法)
 - 返回 typed nil 让 err 判空失效 → [12-05](notes/2026-12.md#12-05-go-返回-typed-nil-会让-err-非空判断失效)
+- http.Client 不设超时，请求永久挂起 → [12-22](notes/2026-12.md#12-22-go-httpclient-不设超时请求会永久挂起)
 
 ### 缓存
 - 击穿 vs 穿透 vs 雪崩 → [11-11](notes/2026-11.md#11-11-缓存击穿-vs-缓存穿透-vs-缓存雪崩-三个概念和解决方案完全不同)
