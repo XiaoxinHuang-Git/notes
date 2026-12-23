@@ -8,7 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
-| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key、systemd Restart 自动拉起、Docker 容器时区与 tzdata、MySQL 无索引 UPDATE 锁全表、MySQL utf8 存 emoji 改 utf8mb4、Go http.Client 不设超时 | 12 条 |
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key、systemd Restart 自动拉起、Docker 容器时区与 tzdata、MySQL 无索引 UPDATE 锁全表、MySQL utf8 存 emoji 改 utf8mb4、Go http.Client 不设超时、PHP foreach 引用遍历后忘 unset | 13 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
@@ -37,6 +37,7 @@
 ### PHP
 - PDO 关闭模拟预处理的差异 → [11-07](notes/2026-11.md#11-07-pdo-关闭模拟预处理后三个行为会变)
 - ThinkPHP whereRaw SQL 注入 → [11-09](notes/2026-11.md#11-09-thinkphp-5x-的-whereraw--query-闭包没转义直接拼用户输入就是-sql-注入)
+- foreach 引用遍历后必须 unset 循环变量 → [12-23](notes/2026-12.md#12-23-php-foreach-引用遍历结束后必须-unset-循环变量)
 
 ### Go
 - defer 和 named return → [11-09](notes/2026-11.md#11-09-go-中-defer-和-named-return-一起用时会修改返回值)
