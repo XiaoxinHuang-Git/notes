@@ -8,7 +8,7 @@
 
 | 月份 | 内容 | 条数 |
 |---|---|---|
-| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key、systemd Restart 自动拉起、Docker 容器时区与 tzdata、MySQL 无索引 UPDATE 锁全表、MySQL utf8 存 emoji 改 utf8mb4、Go http.Client 不设超时、PHP foreach 引用遍历后忘 unset | 13 条 |
+| [2026-12](notes/2026-12.md) | Docker Compose depends_on、MySQL max_allowed_packet、Nginx 413 上传 / proxy_read_timeout、Go typed nil 误判、Linux ulimit -n 文件句柄、Redis UNLINK 异步删大 key、systemd Restart 自动拉起、Docker 容器时区与 tzdata、MySQL 无索引 UPDATE 锁全表、MySQL utf8 存 emoji 改 utf8mb4、Go http.Client 不设超时、PHP foreach 引用遍历后忘 unset、Redis KEYS 阻塞改 SCAN | 14 条 |
 | [2026-11](notes/2026-11.md) | PDO 预处理、Nginx proxy_pass / HTTPS / alias、MySQL 隐式类型转换 / 慢查询 / 连接池、Redis 分布式锁 / Session、Go defer / context、ThinkPHP 注入、Docker 多阶段构建 / 日志轮转、缓存击穿 / JWT 安全 / API 限流 | 18 条 |
 
 ## 快速索引
@@ -33,6 +33,7 @@
 - 分布式锁的三个正确姿势 → [11-09](notes/2026-11.md#11-09-redis-分布式锁的三个正确姿势)
 - PHP Session 存 Redis → [11-10](notes/2026-11.md#11-10-php-用-redis-存-session-的配置和坑)
 - DEL 大 key 阻塞主线程，UNLINK 异步删 → [12-17](notes/2026-12.md#12-17-redis-del-删除大-key-会阻塞主线程改用-unlink-异步删)
+- KEYS 全量遍历阻塞，SCAN 游标增量迭代 → [12-24](notes/2026-12.md#12-24-redis-keys-阻塞主线程全量遍历改用-scan)
 
 ### PHP
 - PDO 关闭模拟预处理的差异 → [11-07](notes/2026-11.md#11-07-pdo-关闭模拟预处理后三个行为会变)
